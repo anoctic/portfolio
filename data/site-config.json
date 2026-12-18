@@ -1,0 +1,396 @@
+{
+  "identity": {
+    "name": "Harshit Sharma",
+    "shortName": "Shuny",
+    "company": "Shuny Group",
+    "website": "https://shuny.group",
+    "role": "Founder of Shuny Group",
+    "positioning": "Founder of Shuny Group — building custom websites, interactive 3D e-commerce storefronts, and multi-tenant SaaS platforms.",
+    "location": "Greater Noida, Uttar Pradesh, India",
+    "shortLocation": "Greater Noida · Remote Worldwide",
+    "email": "anoctic@gmail.com",
+    "phone": "+91 9027003865",
+    "whatsappUrl": "https://wa.me/919027003865",
+    "github": "https://github.com/anoctic",
+    "aboutSummary": "BCA (AIML) student at Galgotias University and independent developer/founder running Shuny Group, delivering full-handover web apps and storefronts for Indian businesses."
+  },
+  "hero": {
+    "eyebrow": "Shuny Group · Harshit Sharma",
+    "headlinePrefix": "Hi, I'm Shuny.",
+    "headlineSoft": "I build",
+    "primaryCta": "Hire me",
+    "secondaryCta": "See my work",
+    "portraitPath": "/hero-portrait.png",
+    "abilityButtonLabel": "My ability card",
+    "statusLeft": "AVAILABLE FOR WORK",
+    "statusCenter": "GREATER NOIDA · REMOTE WORLDWIDE",
+    "statusRight": "SCROLL TO EXPLORE",
+    "flipRoles": [
+      "Web Architect",
+      "3D Storefronts",
+      "SaaS Systems",
+      "UI/UX Designer",
+      "Shuny Founder"
+    ]
+  },
+  "abilityCard": {
+    "badge": "FOUNDER",
+    "subtitle": "BCA (AIML) · Galgotias University",
+    "footerLeft": "based Greater Noida",
+    "footerRight": "full handover",
+    "stats": [
+      {
+        "label": "Web & Next.js",
+        "value": 95
+      },
+      {
+        "label": "Multi-Tenant SaaS",
+        "value": 92
+      },
+      {
+        "label": "3D & WebGL",
+        "value": 88
+      },
+      {
+        "label": "UI/UX Systems",
+        "value": 88
+      }
+    ]
+  },
+  "doorsSection": {
+    "heading": "Magic happens behind the doors",
+    "subheading": "Hover a door to inspect the craft, or step inside to explore live Shuny Group builds.",
+    "doors": [
+      {
+        "slug": "web-development",
+        "navLabel": "Web Development",
+        "plateLines": [
+          "WEB",
+          "DEVELOPER"
+        ],
+        "colorLight": "#22304a",
+        "colorDark": "#1c2840",
+        "heading": "End to end, from sketch to live site",
+        "checklist": [
+          "Discovery & architecture",
+          "Custom Next.js & React builds",
+          "Zero-fee D2C storefronts",
+          "Technical SEO & edge speed",
+          "Full code & domain handover"
+        ]
+      },
+      {
+        "slug": "saas-platforms",
+        "navLabel": "SaaS Platforms",
+        "plateLines": [
+          "SAAS",
+          "PLATFORMS"
+        ],
+        "colorLight": "#4a3540",
+        "colorDark": "#3f2d37",
+        "heading": "Multi-tenant systems built for real ops",
+        "checklist": [
+          "Owner, staff & customer portals",
+          "Supabase & Cloudflare Pages stack",
+          "Digital ledgers, QR & GST billing",
+          "Automated WhatsApp reminders",
+          "Role-based access & live sync"
+        ]
+      },
+      {
+        "slug": "3d-ui-ux",
+        "navLabel": "3D & UI/UX",
+        "plateLines": [
+          "3D &",
+          "UI/UX"
+        ],
+        "colorLight": "#7a8670",
+        "colorDark": "#66705d",
+        "heading": "Interactive 3D & conversion-first interfaces",
+        "checklist": [
+          "Three.js & WebGL product showcases",
+          "Mobile-first checkout flows",
+          "Wireframes & design systems",
+          "Interactive prototypes & motion",
+          "Tested on real mobile hardware"
+        ]
+      },
+      {
+        "slug": "brand-digital",
+        "navLabel": "Brand & Digital",
+        "plateLines": [
+          "BRAND &",
+          "DIGITAL"
+        ],
+        "colorLight": "#a4552c",
+        "colorDark": "#8c4826",
+        "heading": "Visual identity true to the business",
+        "checklist": [
+          "Brand systems & geometric marks",
+          "D2C packaging & campaign visuals",
+          "Instagram & WhatsApp funnels",
+          "Strong type & clear hierarchy",
+          "Launch-ready assets for every channel"
+        ]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "slug": "shunystays",
+      "title": "ShunyStays",
+      "brand": "Shuny Group · SaaS",
+      "tagline": "Multi-tenant PG & hostel operating system",
+      "description": "Multi-tenant PG & hostel management PWA built with Cloudflare Pages and Supabase — featuring Owner, Warden, Resident, and Super Admin portals, digital rent ledgers, and QR gate passes.",
+      "door": "saas-platforms",
+      "categoryLabel": "SaaS Platform",
+      "liveUrl": "https://shunystays.com",
+      "previewImage": "/projects/shunystays.png",
+      "hasCapturedScreenshot": true,
+      "techStack": [
+        "Next.js",
+        "Cloudflare Pages",
+        "Supabase",
+        "PWA",
+        "QR Passes"
+      ],
+      "highlights": [
+        "4 dedicated portals: Owner, Warden, Resident & Super Admin",
+        "Digital rent ledgers with automated receipt tracking",
+        "QR-based resident gate passes & room occupancy management"
+      ],
+      "year": "2026"
+    },
+    {
+      "slug": "ecorce-parfums-3d",
+      "title": "Écorce Parfums 3D",
+      "brand": "Shuny Group · 3D Commerce",
+      "tagline": "Interactive 3D fragrance e-commerce storefront",
+      "description": "Interactive 3D fragrance e-commerce storefront demo with WebGL bottle inspection, UPI-ready checkout architecture, and zero monthly Shopify fees.",
+      "door": "3d-ui-ux",
+      "categoryLabel": "3D E-Commerce",
+      "liveUrl": "https://ecorce-parfums-3d.vercel.app",
+      "previewImage": "/projects/ecorce-parfums-3d.png",
+      "hasCapturedScreenshot": true,
+      "techStack": [
+        "Next.js",
+        "Three.js / WebGL",
+        "Tailwind CSS",
+        "UPI-Ready"
+      ],
+      "highlights": [
+        "Real-time 3D fragrance bottle showcase in the browser",
+        "UPI-ready direct checkout with zero recurring platform fees",
+        "Editorial luxury typography & smooth intro choreography"
+      ],
+      "year": "2026"
+    },
+    {
+      "slug": "restrodex-os",
+      "title": "Restrodex OS",
+      "brand": "RESTRO DEX • OS · A Shuny Group Company",
+      "tagline": "All-in-one restaurant & cafe operating system",
+      "description": "Restaurant management system built under Shuny Group — uniting table & QR ordering, kitchen order tickets, GST billing, and UPI payments from one screen.",
+      "door": "saas-platforms",
+      "categoryLabel": "Restaurant SaaS",
+      "liveUrl": "https://restrodex.vercel.app",
+      "previewImage": "/projects/restrodex-os.png",
+      "hasCapturedScreenshot": true,
+      "techStack": [
+        "Next.js",
+        "TypeScript",
+        "QR Ordering",
+        "GST & UPI"
+      ],
+      "highlights": [
+        "Table QR ordering synced directly to Kitchen Order Tickets",
+        "GST-compliant billing & instant UPI settlement flow",
+        "Built for Indian cafes, QSRs, and multi-table restaurants"
+      ],
+      "year": "2026"
+    },
+    {
+      "slug": "gymos-cloud",
+      "title": "GymOS Cloud Edition",
+      "brand": "Shuny Digital Lift · Fitness Planet",
+      "tagline": "Multi-tenant gym management & QR kiosk OS",
+      "description": "Multi-tenant gym management system built for Fitness Planet Unisex Gym (Sikandrabad) — dynamic member ID cards, QR kiosk attendance, and automated WhatsApp fee reminders.",
+      "door": "saas-platforms",
+      "categoryLabel": "Gym SaaS",
+      "liveUrl": null,
+      "previewImage": "/projects/gymos-cloud.png",
+      "hasCapturedScreenshot": false,
+      "techStack": [
+        "Next.js",
+        "Cloudflare Workers",
+        "Supabase",
+        "WhatsApp Alerts"
+      ],
+      "highlights": [
+        "Dynamic digital member ID cards & QR kiosk check-in",
+        "Automated WhatsApp fee & membership expiry reminders",
+        "Built and deployed for Fitness Planet Unisex Gym, Sikandrabad"
+      ],
+      "year": "2026"
+    },
+    {
+      "slug": "shunylooms",
+      "title": "Shuny Looms",
+      "brand": "Shuny Group · Heritage D2C",
+      "tagline": "Banarasi handwoven silk e-commerce storefront",
+      "description": "Heritage Banarasi handwoven silk e-commerce storefront under Shuny Group — featuring interactive Try the Look styling, filterable garment rack, and a 3-silk weaving builder.",
+      "door": "web-development",
+      "categoryLabel": "D2C Storefront",
+      "liveUrl": "https://shunylooms.vercel.app",
+      "previewImage": "/projects/shunylooms.png",
+      "hasCapturedScreenshot": true,
+      "techStack": [
+        "Next.js",
+        "React",
+        "Interactive Lookbook",
+        "Tailwind CSS"
+      ],
+      "highlights": [
+        "Interactive Try the Look & 3-silk weaving builder",
+        "Filterable garment rack & bridal edit showcase",
+        "Custom cloud-hosted storefront with full brand ownership"
+      ],
+      "year": "2026"
+    },
+    {
+      "slug": "shunyec",
+      "title": "SHUNY 3D Studio",
+      "brand": "Shuny Group · 3D Apparel",
+      "tagline": "Three.js r185 3D Hangar Studio & apparel racks",
+      "description": "Interactive 3D & WebGL apparel storefront under Shuny Group — featuring a runway lookbook carousel, curved clothing rails, and a Three.js r185 3D Hangar Studio archive.",
+      "door": "3d-ui-ux",
+      "categoryLabel": "3D WebGL Studio",
+      "liveUrl": "https://shunyec.vercel.app",
+      "previewImage": "/projects/shunyec.png",
+      "hasCapturedScreenshot": true,
+      "techStack": [
+        "Next.js",
+        "Three.js r185",
+        "WebGL",
+        "Interactive Racks"
+      ],
+      "highlights": [
+        "Three.js r185 3D Hangar Studio interactive garment rail",
+        "Curved & elliptical clothing rails with rotating product rack",
+        "Runway lookbook carousel engineered for mobile & desktop"
+      ],
+      "year": "2026"
+    },
+    {
+      "slug": "fruitivo-perfume-store",
+      "title": "Fruitivo Perfume Store",
+      "brand": "Shuny Group · D2C Storefront",
+      "tagline": "Mobile-first D2C fragrance storefront",
+      "description": "D2C perfume e-commerce storefront designed for mobile-first browsing and direct cloud-hosted ordering without recurring marketplace commissions.",
+      "door": "web-development",
+      "categoryLabel": "D2C Storefront",
+      "liveUrl": "https://fruitivo-perfume-store.vercel.app",
+      "previewImage": "/projects/fruitivo-perfume-store.png",
+      "hasCapturedScreenshot": true,
+      "techStack": [
+        "Next.js",
+        "Tailwind CSS",
+        "Mobile-First",
+        "Direct Ordering"
+      ],
+      "highlights": [
+        "Mobile-first product discovery & fast add-to-bag UX",
+        "Direct cloud-hosted ordering with zero platform commissions",
+        "Clean visual hierarchy tailored for fragrance storytelling"
+      ],
+      "year": "2025"
+    },
+    {
+      "slug": "shuny-perfumes",
+      "title": "Shuny Perfumes",
+      "brand": "Shuny Group · Social-to-Web Commerce",
+      "tagline": "Fragrance & decant storefront for social traffic",
+      "description": "Fragrance and decant e-commerce storefront built to convert Instagram and WhatsApp traffic into direct website orders.",
+      "door": "brand-digital",
+      "categoryLabel": "D2C & Conversion",
+      "liveUrl": "https://shunypf.vercel.app",
+      "previewImage": "/projects/shuny-perfumes.png",
+      "hasCapturedScreenshot": true,
+      "techStack": [
+        "Next.js",
+        "WhatsApp Funnel",
+        "Decant Catalog",
+        "Vercel"
+      ],
+      "highlights": [
+        "Designed to convert Instagram & WhatsApp traffic into direct orders",
+        "Curated decant & full-bottle variant selection",
+        "Fast-loading storefront optimized for mobile social links"
+      ],
+      "year": "2025"
+    }
+  ],
+  "storySection": {
+    "eyebrow": "My story",
+    "heading": "Let's go back in time.",
+    "chapters": [
+      {
+        "year": "2026",
+        "dateRange": "2025 — Now",
+        "title": "Founder, Shuny Group",
+        "org": "Greater Noida, Uttar Pradesh · Remote-first",
+        "bullets": [
+          "Running Shuny Group (shuny.group), delivering custom websites, interactive 3D e-commerce storefronts, and multi-tenant SaaS platforms with full handover for Indian businesses.",
+          "Replacing bloated monthly SaaS and Shopify subscriptions with fast, owned cloud infrastructure on Cloudflare Pages, Vercel, and Supabase."
+        ],
+        "ambA": "rgba(34, 48, 74, 0.22)",
+        "ambB": "rgba(164, 85, 44, 0.16)"
+      },
+      {
+        "year": "2026",
+        "dateRange": "2025 — 2026",
+        "title": "Multi-Tenant SaaS & POS Systems",
+        "org": "ShunyStays · GymOS Cloud · Restrodex OS",
+        "bullets": [
+          "Built ShunyStays (shunystays.com), a multi-tenant PG & hostel PWA with Owner, Warden, Resident, and Super Admin portals, digital rent ledgers, and QR gate passes.",
+          "Shipped GymOS Cloud Edition for Fitness Planet Unisex Gym (Sikandrabad) with QR kiosk attendance and WhatsApp fee reminders, alongside Restrodex OS for cafes and restaurants."
+        ],
+        "ambA": "rgba(74, 53, 64, 0.22)",
+        "ambB": "rgba(34, 48, 74, 0.16)"
+      },
+      {
+        "year": "2025",
+        "dateRange": "2024 — 2025",
+        "title": "Interactive 3D & D2C Storefronts",
+        "org": "Écorce Parfums 3D · Shuny Looms · Fruitivo · Shuny Perfumes",
+        "bullets": [
+          "Engineered interactive Three.js / WebGL product showcases (Écorce Parfums 3D, SHUNY 3D Studio) and heritage silk e-commerce (Shuny Looms).",
+          "Launched mobile-first D2C fragrance storefronts (Fruitivo, Shuny Perfumes) built to convert Instagram and WhatsApp traffic into direct orders."
+        ],
+        "ambA": "rgba(122, 134, 112, 0.24)",
+        "ambB": "rgba(164, 85, 44, 0.16)"
+      },
+      {
+        "year": "2023",
+        "dateRange": "2023 — Present",
+        "title": "BCA (AIML) Student",
+        "org": "Galgotias University, Greater Noida",
+        "bullets": [
+          "Pursuing Bachelor of Computer Applications in Artificial Intelligence & Machine Learning while building and shipping production client software.",
+          "Bridging applied engineering, clean UI/UX craft, and real-world Indian business operations under Shuny Group."
+        ],
+        "ambA": "rgba(164, 85, 44, 0.22)",
+        "ambB": "rgba(122, 134, 112, 0.18)"
+      }
+    ]
+  },
+  "footer": {
+    "eyebrow": "AVAILABLE FOR NEW WORK",
+    "headingTop": "Need something built?",
+    "headingSoft": "Let's make it happen.",
+    "description": "Custom websites, interactive 3D e-commerce storefronts, and multi-tenant SaaS platforms — built by Shuny Group with full code & cloud handover.",
+    "primaryCta": "Hire me",
+    "secondaryCta": "See all work",
+    "copyright": "© 2026 Harshit Sharma · Shuny Group."
+  }
+}
