@@ -158,14 +158,6 @@ export function Footer({
               >
                 WhatsApp {identity.phone}
               </a>
-              <a
-                href={identity.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-white transition-colors"
-              >
-                GitHub @anoctic
-              </a>
               <span className="text-[#E8E4E0]/55">
                 Local time {timeText || "—"} IST
               </span>

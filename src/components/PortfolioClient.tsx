@@ -34,6 +34,7 @@ export function PortfolioClient({ initialConfig }: PortfolioClientProps) {
     "home"
   );
   const [showTopBtn, setShowTopBtn] = useState(false);
+  const [scrollRatio, setScrollRatio] = useState(0);
   const [abilityOpen, setAbilityOpen] = useState(false);
   const [portalOpen, setPortalOpen] = useState(false);
   const [activeDoor, setActiveDoor] = useState<DoorSlug | "all">("all");
@@ -80,6 +81,8 @@ export function PortfolioClient({ initialConfig }: PortfolioClientProps) {
       const y = window.scrollY;
       const docH = document.documentElement.scrollHeight;
       const winH = window.innerHeight;
+      const maxScroll = Math.max(1, docH - winH);
+      setScrollRatio(Math.min(1, Math.max(0, y / maxScroll)));
       setShowTopBtn(y > winH * 0.7 && y + winH < docH - 220);
 
       const worksEl = document.getElementById("works");
@@ -148,16 +151,42 @@ export function PortfolioClient({ initialConfig }: PortfolioClientProps) {
         onOpenPortal={handleOpenPortal}
       />
 
-      {showTopBtn && (
-        <button
-          type="button"
-          className="totop"
-          aria-label="Back to top"
-          onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+      <button
+        type="button"
+        className={`totop ${showTopBtn ? "show" : ""}`}
+        aria-label="Back to top"
+        onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+      >
+        <svg
+          className="ring"
+          width="48"
+          height="48"
+          viewBox="0 0 48 48"
+          aria-hidden="true"
         >
-          <ArrowUp size={18} />
-        </button>
-      )}
+          <circle
+            cx="24"
+            cy="24"
+            r="22"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.5"
+            strokeOpacity="0.2"
+          />
+          <circle
+            cx="24"
+            cy="24"
+            r="22"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.5"
+            strokeDasharray="138.23"
+            strokeDashoffset={138.23 * (1 - scrollRatio)}
+            style={{ transition: "stroke-dashoffset 0.12s linear" }}
+          />
+        </svg>
+        <ArrowUp size={18} className="ar" />
+      </button>
 
       <AbilityCardModal
         open={abilityOpen}

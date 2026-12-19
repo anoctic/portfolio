@@ -4,7 +4,7 @@ export const IDENTITY = {
   name: "Harshit Kumar Sharma",
   shortName: "Harshit",
   company: "Shuny Group",
-  website: "https://shuny.group",
+  website: "https://shunygroup.org",
   role: "Founder of Shuny Group",
   positioning:
     "Founder of Shuny Group — building custom websites, interactive 3D e-commerce storefronts, and multi-tenant SaaS platforms.",
@@ -116,7 +116,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     title: "Founder, Shuny Group",
     org: "Greater Noida, Uttar Pradesh · Remote-first",
     bullets: [
-      "Running Shuny Group (shuny.group), delivering custom websites, interactive 3D e-commerce storefronts, and multi-tenant SaaS platforms with full handover for Indian businesses.",
+      "Running Shuny Group (shunygroup.org), delivering custom websites, interactive 3D e-commerce storefronts, and multi-tenant SaaS platforms with full handover for Indian businesses.",
       "Replacing bloated monthly SaaS and Shopify subscriptions with fast, owned cloud infrastructure on Cloudflare Pages, Vercel, and Supabase.",
     ],
     ambA: "rgba(34, 48, 74, 0.22)",

@@ -7,7 +7,7 @@ import { ShunyLogo } from "@/components/ShunyLogo";
 export const metadata = {
   title: "Privacy & Credits — Shuny Group",
   description:
-    "Privacy policy, data handling, and credits for Harshit Kumar Sharma and Shuny Group (shuny.group).",
+    "Privacy policy, data handling, and credits for Harshit Kumar Sharma and Shuny Group (shunygroup.org).",
 };
 
 export default function LegalPage() {

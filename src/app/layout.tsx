@@ -10,14 +10,14 @@ const onest = Onest({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://shuny.group"),
+  metadataBase: new URL("https://shunygroup.org"),
   title: "Harshit Kumar Sharma — Shuny Group | Web, 3D Commerce & SaaS",
   description:
     "Harshit Kumar Sharma, Founder of Shuny Group in Greater Noida. Building custom websites, interactive 3D e-commerce storefronts, and multi-tenant SaaS platforms with full handover.",
   keywords: [
     "Harshit Kumar Sharma",
     "Shuny Group",
-    "shuny.group",
+    "shunygroup.org",
     "3D e-commerce",
     "Multi-tenant SaaS",
     "Next.js developer India",
@@ -26,12 +26,12 @@ export const metadata: Metadata = {
     "GymOS",
     "Restrodex",
   ],
-  authors: [{ name: "Harshit Kumar Sharma", url: "https://shuny.group" }],
+  authors: [{ name: "Harshit Kumar Sharma", url: "https://shunygroup.org" }],
   openGraph: {
     title: "Harshit Kumar Sharma — Shuny Group",
     description:
       "Custom websites, interactive 3D e-commerce storefronts, and multi-tenant SaaS platforms built by Shuny Group.",
-    url: "https://shuny.group",
+    url: "https://shunygroup.org",
     siteName: "Shuny Group",
     locale: "en_IN",
     type: "website",

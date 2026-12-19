@@ -151,7 +151,7 @@ export function AbilityCardModal({
             >
               <div className="flex items-center justify-between">
                 <span className="font-mono text-[11px] uppercase tracking-widest text-[#e7d29d]">
-                  SHUNY.GROUP
+                  SHUNYGROUP.ORG
                 </span>
                 <ShunyLogo size={20} className="text-[#e7d29d]" />
               </div>
@@ -164,7 +164,7 @@ export function AbilityCardModal({
                 <div className="pt-2 font-mono text-xs text-[#e7d29d] space-y-1">
                   <div>{identity.email}</div>
                   <div>{identity.phone}</div>
-                  <div>{identity.github.replace("https://", "")}</div>
+                  <div>{identity.website.replace("https://", "")}</div>
                 </div>
               </div>
 

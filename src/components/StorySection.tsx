@@ -133,6 +133,7 @@ export function StorySection({ storySection }: StorySectionProps) {
 
           {/* Right Vertical Timeline Chapters */}
           <div className="story__track">
+            <span className="story__dot" aria-hidden="true" />
             {chapters.map((ch, idx) => (
               <div
                 key={`${ch.title}-${idx}`}

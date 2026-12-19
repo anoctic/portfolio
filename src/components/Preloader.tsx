@@ -63,7 +63,7 @@ export function Preloader() {
           style={{ opacity: out ? 0 : 1 }}
         >
           <span>OPENING UP THE WORK</span>
-          <span>SHUNY.GROUP · GREATER NOIDA</span>
+          <span>SHUNYGROUP.ORG · GREATER NOIDA</span>
         </div>
 
         {/* Stacked gradient pills flying out horizontally */}
